@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Professional Color Palette -->
+    <!-- Primary Colors -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_variant">#1565C0</color>
+    <color name="on_primary">#FFFFFF</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#43A047</color>
+    <color name="on_secondary">#FFFFFF</color>
+    
+    <!-- Error Colors -->
+    <color name="error">#E53935</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#F9FAFB</color>
+    <color name="on_background">#212121</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="on_surface">#212121</color>
+    <color name="on_surface_variant">#616161</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#FFC107</color>
+    <color name="on_accent">#212121</color>
+    
+    <!-- Neutral/Resolved Colors -->
+    <color name="neutral">#9E9E9E</color>
+    <color name="on_neutral">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="text_hint">#9E9E9E</color>
+    
+    <!-- Status Colors -->
+    <color name="available">#43A047</color>
+    <color name="full">#E53935</color>
+    <color name="partial">#FFC107</color>
+    
+    <!-- Legacy colors for compatibility -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

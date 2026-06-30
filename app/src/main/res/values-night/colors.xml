@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Dark Mode Color Palette -->
+    <!-- Primary Colors -->
+    <color name="primary">#90CAF9</color>
+    <color name="primary_variant">#64B5F6</color>
+    <color name="on_primary">#121212</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#66BB6A</color>
+    <color name="on_secondary">#121212</color>
+    
+    <!-- Error Colors -->
+    <color name="error">#EF5350</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#121212</color>
+    <color name="on_background">#FFFFFF</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2C2C2C</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="on_surface_variant">#B0B0B0</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#FFD54F</color>
+    <color name="on_accent">#121212</color>
+    
+    <!-- Neutral/Resolved Colors -->
+    <color name="neutral">#757575</color>
+    <color name="on_neutral">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#757575</color>
+    
+    <!-- Status Colors -->
+    <color name="available">#66BB6A</color>
+    <color name="full">#EF5350</color>
+    <color name="partial">#FFD54F</color>
+</resources>
+

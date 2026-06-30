@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_food_attendance"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="@string/menu_food_attendance" />
+        <item
+            android:id="@+id/nav_community"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="@string/menu_community" />
+        <item
+            android:id="@+id/nav_rooms"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="@string/menu_rooms" />
+        <item
+            android:id="@+id/nav_directory"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="@string/menu_directory" />
+        <item
+            android:id="@+id/nav_analytics"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="@string/menu_analytics"
+            android:visible="false" />
+    </group>
+
+    <group android:id="@+id/group_settings">
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="@string/menu_profile" />
+    </group>
+</menu>
